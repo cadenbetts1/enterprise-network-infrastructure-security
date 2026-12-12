@@ -11,6 +11,7 @@ Designed and configured a simulated multi-site enterprise network to develop pra
 - Cisco 2960 Access Switches
 
 ## Network Architecture
+![Enterprise Network Topology](network-topology.png)
 - Headquarters, branch office, and simulated ISP
 - 3 routers and 5 switches
 - 2 servers and 6 end-user computers
